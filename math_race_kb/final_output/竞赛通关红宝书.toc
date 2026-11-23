@@ -1,0 +1,33 @@
+\contentsline {chapter}{前言与考情全景总览}{ii}{chapter*.1}%
+\contentsline {chapter}{\numberline {第一章\hspace {.3em}}函数、极限与连续}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}函数性质与构造}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}极限求解（综合）}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}连续性与间断点}{4}{section.1.3}%
+\contentsline {chapter}{\numberline {第二章\hspace {.3em}}一元函数微分学}{6}{chapter.2}%
+\contentsline {section}{\numberline {2.1}导数与高阶导数计算}{6}{section.2.1}%
+\contentsline {section}{\numberline {2.2}微分中值定理与不等式证明}{8}{section.2.2}%
+\contentsline {section}{\numberline {2.3}极值、凹凸性与曲率}{9}{section.2.3}%
+\contentsline {chapter}{\numberline {第三章\hspace {.3em}}一元函数积分学}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}不定积分技巧}{11}{section.3.1}%
+\contentsline {section}{\numberline {3.2}定积分计算与对称性/区间再现}{12}{section.3.2}%
+\contentsline {section}{\numberline {3.3}变限积分与反常积分敛散性}{14}{section.3.3}%
+\contentsline {section}{\numberline {3.4}积分不等式与几何应用}{15}{section.3.4}%
+\contentsline {chapter}{\numberline {第四章\hspace {.3em}}多元函数微分学与空间解析几何}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}空间解析几何与向量代数}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}多元极限、偏导与全微分}{18}{section.4.2}%
+\contentsline {section}{\numberline {4.3}隐函数求导与条件极值}{20}{section.4.3}%
+\contentsline {chapter}{\numberline {第五章\hspace {.3em}}多元数量值函数积分}{21}{chapter.5}%
+\contentsline {section}{\numberline {5.1}二重积分（换序/极坐标/对称性）}{21}{section.5.1}%
+\contentsline {section}{\numberline {5.2}三重积分（柱面/球面坐标）}{22}{section.5.2}%
+\contentsline {section}{\numberline {5.3}第一型曲线与曲面积分}{23}{section.5.3}%
+\contentsline {chapter}{\numberline {第六章\hspace {.3em}}多元向量值函数积分与场论}{25}{chapter.6}%
+\contentsline {section}{\numberline {6.1}第二型曲线积分与格林公式}{25}{section.6.1}%
+\contentsline {section}{\numberline {6.2}第二型曲面积分、高斯公式与斯托克斯公式}{26}{section.6.2}%
+\contentsline {chapter}{\numberline {第七章\hspace {.3em}}常微分方程}{29}{chapter.7}%
+\contentsline {section}{\numberline {7.1}一阶与可降阶微分方程}{29}{section.7.1}%
+\contentsline {section}{\numberline {7.2}高阶常系数与欧拉方程}{30}{section.7.2}%
+\contentsline {chapter}{\numberline {第八章\hspace {.3em}}无穷级数}{32}{chapter.8}%
+\contentsline {section}{\numberline {8.1}常数项级数敛散性判别}{32}{section.8.1}%
+\contentsline {section}{\numberline {8.2}幂级数收敛域、求和与傅里叶级数}{33}{section.8.2}%
+\contentsline {chapter}{附录 A 考前 7 天冲刺核心速记表 (Cheatsheet 7-Days)}{36}{chapter*.4}%
+\contentsline {chapter}{附录 B 三轮复习路线图与考场得分工程学}{38}{chapter*.5}%
